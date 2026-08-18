@@ -1,0 +1,26 @@
+{
+  "entities": {
+    "TrackerState": {
+      "title": "Tracker State",
+      "description": "Global state for the 365-day blog tracker synced across devices",
+      "type": "object",
+      "properties": {
+        "posts": {
+          "type": "array",
+          "description": "List of 365 blog post items with read and corrected status"
+        },
+        "updatedAt": {
+          "type": "number",
+          "description": "Timestamp of the last modification"
+        }
+      },
+      "required": ["posts", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/tracker/{docId}": {
+      "schema": "TrackerState",
+      "description": "Stores the global 365 tracker dataset for cross-device real-time sync"
+    }
+  }
+}

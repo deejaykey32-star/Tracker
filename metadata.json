@@ -1,0 +1,6 @@
+{
+  "name": "Tracker Wpisów Bloga 365",
+  "description": "Mobilny tracker 365 wpisów (25 grudnia — 24 grudnia) z synchronizacją danych w czasie rzeczywistym na wszystkich urządzeniach oraz lokalnym zapisem offline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
